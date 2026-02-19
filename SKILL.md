@@ -3,7 +3,7 @@ name: hard-decision-framework
 description: Provide a framework for making and executing difficult people decisions that leaders typically avoid - firing, demoting, and addressing underperformance.
 license: MIT
 metadata:
-  version: 1.0.4139
+  version: 1.0.4140
   author: sethmblack
 repository: https://github.com/sethmblack/paks-skills
 keywords:
